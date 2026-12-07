@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ayresdaioneto.pt">Portfolio</a> &nbsp;|&nbsp;
+  <a href="https://ayresdaioneto.pt/en">Portfolio</a> &nbsp;|&nbsp;
   <a href="https://www.linkedin.com/in/ayres-daio-neto"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="16" height="16" alt="" />&nbsp;LinkedIn</a> &nbsp;|&nbsp;
   <a href="mailto:ayresdaioneto@gmail.com">ayresdaioneto@gmail.com</a>
 </p>
@@ -17,16 +17,17 @@
 
 I'm a full-stack developer from Coimbra. I build websites, web platforms and mobile apps, and I'm comfortable on the Linux server side too, from database design to deployment. I like projects that solve real problems: helpdesk, production control, health tracking, finance and accessibility.
 
-I'm open to developer opportunities and, soon, to small freelance projects: websites, web platforms, automation, and server and email setup. More details on my [services page](https://ayresdaioneto.pt/servicos), [skills page](https://ayresdaioneto.pt/competencias) and [blog](https://ayresdaioneto.pt/blog).
+I'm open to developer, QA and IT roles, on-site in Coimbra or remote. I also take on freelance projects: websites, web platforms, automation, and server and email setup. More details on my [services page](https://ayresdaioneto.pt/en/services), [skills page](https://ayresdaioneto.pt/en/skills) and [blog](https://ayresdaioneto.pt/en/blog).
 
 ## Tech Stack
 
 | Area | Technologies |
 | :--- | :--- |
 | **Languages** | <a href="https://www.php.net"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="18" height="18" alt="" />&nbsp;PHP</a> &nbsp;&nbsp; <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="18" height="18" alt="" />&nbsp;JavaScript</a> &nbsp;&nbsp; <a href="https://www.typescriptlang.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="18" height="18" alt="" />&nbsp;TypeScript</a> &nbsp;&nbsp; <a href="https://www.python.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="18" height="18" alt="" />&nbsp;Python</a> &nbsp;&nbsp; <a href="https://learn.microsoft.com/dotnet/csharp/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="18" height="18" alt="" />&nbsp;C#</a> &nbsp;&nbsp; <a href="https://dev.java"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="18" height="18" alt="" />&nbsp;Java</a> &nbsp;&nbsp; <a href="https://en.wikipedia.org/wiki/C_(programming_language)"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="18" height="18" alt="" />&nbsp;C</a> &nbsp;&nbsp; <a href="https://nodejs.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="18" height="18" alt="" />&nbsp;Node.js</a> |
-| **Frontend and Mobile** | <a href="https://react.dev"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="18" height="18" alt="" />&nbsp;React</a> &nbsp;&nbsp; <a href="https://reactnative.dev"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="18" height="18" alt="" />&nbsp;React Native</a> &nbsp;&nbsp; <a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="18" height="18" alt="" />&nbsp;HTML5</a> &nbsp;&nbsp; <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="18" height="18" alt="" />&nbsp;CSS3</a> &nbsp;&nbsp; <a href="https://nextjs.org">Next.js</a> &nbsp;&nbsp; <a href="https://tailwindcss.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="18" height="18" alt="" />&nbsp;Tailwind CSS</a> &nbsp;&nbsp; <a href="https://www.tensorflow.org/js"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="18" height="18" alt="" />&nbsp;TensorFlow.js</a> &nbsp;&nbsp; <a href="https://wordpress.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-original.svg" width="18" height="18" alt="" />&nbsp;WordPress</a> |
-| **Backend and Data** | <a href="https://spring.io/projects/spring-boot"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="18" height="18" alt="" />&nbsp;Spring Boot</a> &nbsp;&nbsp; <a href="https://www.mysql.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="18" height="18" alt="" />&nbsp;MySQL</a> &nbsp;&nbsp; <a href="https://www.postgresql.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="18" height="18" alt="" />&nbsp;PostgreSQL</a> &nbsp;&nbsp; <a href="https://www.sqlite.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="18" height="18" alt="" />&nbsp;SQLite</a> &nbsp;&nbsp; <a href="https://firebase.google.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="18" height="18" alt="" />&nbsp;Firebase</a> &nbsp;&nbsp; <a href="https://en.wikipedia.org/wiki/REST">REST APIs</a> &nbsp;&nbsp; <a href="https://en.wikipedia.org/wiki/Role-based_access_control">RBAC</a> |
+| **Frontend and Mobile** | <a href="https://react.dev"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="18" height="18" alt="" />&nbsp;React</a> &nbsp;&nbsp; <a href="https://reactnative.dev"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="18" height="18" alt="" />&nbsp;React Native</a> &nbsp;&nbsp; <a href="https://expo.dev"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg" width="18" height="18" alt="" />&nbsp;Expo</a> &nbsp;&nbsp; <a href="https://flutter.dev"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="18" height="18" alt="" />&nbsp;Flutter</a> &nbsp;&nbsp; <a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="18" height="18" alt="" />&nbsp;HTML5</a> &nbsp;&nbsp; <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="18" height="18" alt="" />&nbsp;CSS3</a> &nbsp;&nbsp; <a href="https://nextjs.org">Next.js</a> &nbsp;&nbsp; <a href="https://tailwindcss.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="18" height="18" alt="" />&nbsp;Tailwind CSS</a> &nbsp;&nbsp; <a href="https://www.tensorflow.org/js"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="18" height="18" alt="" />&nbsp;TensorFlow.js</a> &nbsp;&nbsp; <a href="https://wordpress.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-original.svg" width="18" height="18" alt="" />&nbsp;WordPress</a> |
+| **Backend and Data** | <a href="https://laravel.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="18" height="18" alt="" />&nbsp;Laravel</a> &nbsp;&nbsp; <a href="https://spring.io/projects/spring-boot"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="18" height="18" alt="" />&nbsp;Spring Boot</a> &nbsp;&nbsp; <a href="https://www.mysql.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="18" height="18" alt="" />&nbsp;MySQL</a> &nbsp;&nbsp; <a href="https://www.postgresql.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="18" height="18" alt="" />&nbsp;PostgreSQL</a> &nbsp;&nbsp; <a href="https://www.sqlite.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="18" height="18" alt="" />&nbsp;SQLite</a> &nbsp;&nbsp; <a href="https://firebase.google.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="18" height="18" alt="" />&nbsp;Firebase</a> &nbsp;&nbsp; <a href="https://en.wikipedia.org/wiki/REST">REST APIs</a> &nbsp;&nbsp; <a href="https://en.wikipedia.org/wiki/Role-based_access_control">RBAC</a> |
 | **Infrastructure and Tools** | <a href="https://www.kernel.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="18" height="18" alt="" />&nbsp;Linux</a> &nbsp;&nbsp; <a href="https://ubuntu.com/server"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" width="18" height="18" alt="" />&nbsp;Ubuntu Server</a> &nbsp;&nbsp; <a href="https://git-scm.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="18" height="18" alt="" />&nbsp;Git</a> &nbsp;&nbsp; <a href="https://en.wikipedia.org/wiki/Domain_Name_System">DNS</a> &nbsp;&nbsp; <a href="https://en.wikipedia.org/wiki/Transport_Layer_Security">SSL</a> &nbsp;&nbsp; <a href="https://en.wikipedia.org/wiki/Virtual_private_server">VPS</a> &nbsp;&nbsp; <a href="https://www.postfix.org">Postfix</a> &nbsp;&nbsp; <a href="https://dmarc.org">SPF, DKIM, DMARC</a> &nbsp;&nbsp; <a href="https://n8n.io">n8n</a> |
+| **Currently studying** | <a href="https://learn.microsoft.com/dotnet/csharp/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="18" height="18" alt="" />&nbsp;C#</a> &nbsp;&nbsp; <a href="https://dev.java"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="18" height="18" alt="" />&nbsp;Java</a> &nbsp;&nbsp; <a href="https://kotlinlang.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="18" height="18" alt="" />&nbsp;Kotlin</a> |
 
 ## Featured Projects
 
@@ -41,7 +42,7 @@ Final-year project (PAP) of my technical course. A ticketing platform where a si
 
 **Stack:** [PHP](https://www.php.net), [MySQL](https://www.mysql.com), [HTML5](https://developer.mozilla.org/docs/Web/HTML), [CSS3](https://developer.mozilla.org/docs/Web/CSS), [JavaScript](https://developer.mozilla.org/docs/Web/JavaScript)
 
-**Links:** [Live demo](https://daiodesk.xo.je/) · [Project details](https://ayresdaioneto.pt/projetos) · [Ask about the source code](mailto:ayresdaioneto@gmail.com?subject=DaioDesk)
+**Links:** [Live demo](https://daiodesk.xo.je/) · [Project details](https://ayresdaioneto.pt/en/projects) · [Ask about the source code](mailto:ayresdaioneto@gmail.com?subject=DaioDesk)
 
 ### Kalocron: Clinical Nutrition Mobile App
 
@@ -52,7 +53,7 @@ Native mobile app for clinical nutrition and therapeutic adherence, with real-ti
 
 **Stack:** [React Native](https://reactnative.dev), [Expo](https://expo.dev), [TypeScript](https://www.typescriptlang.org), [SQLite](https://www.sqlite.org), [Firebase](https://firebase.google.com)
 
-**Links:** [Project details](https://ayresdaioneto.pt/projetos) · [Ask about the source code](mailto:ayresdaioneto@gmail.com?subject=Kalocron)
+**Links:** [Project details](https://ayresdaioneto.pt/en/projects) · [Ask about the source code](mailto:ayresdaioneto@gmail.com?subject=Kalocron)
 
 ### Kalocron Web: Clinical and Longevity Ecosystem
 
@@ -64,7 +65,7 @@ Web version of the Kalocron health ecosystem, built on Zero Trust principles and
 
 **Stack:** [React](https://react.dev), [TypeScript](https://www.typescriptlang.org), [Spring Boot](https://spring.io/projects/spring-boot), [Firebase](https://firebase.google.com)
 
-**Links:** [Project details](https://ayresdaioneto.pt/projetos) · [Ask about the source code](mailto:ayresdaioneto@gmail.com?subject=Kalocron%20Web)
+**Links:** [Project details](https://ayresdaioneto.pt/en/projects) · [Ask about the source code](mailto:ayresdaioneto@gmail.com?subject=Kalocron%20Web)
 
 ### MOBIpeople: Production Management and Control Platform
 
@@ -72,7 +73,7 @@ Web platform for managing and controlling production, built from scratch during 
 
 **Stack:** [HTML5](https://developer.mozilla.org/docs/Web/HTML), [CSS3](https://developer.mozilla.org/docs/Web/CSS), [JavaScript](https://developer.mozilla.org/docs/Web/JavaScript), [PHP](https://www.php.net), [MySQL](https://www.mysql.com), PHPMailer (SMTP)
 
-**Links:** [Project details](https://ayresdaioneto.pt/projetos) · [Internship experience](https://ayresdaioneto.pt/experiencia) · [Ask about this project](mailto:ayresdaioneto@gmail.com?subject=MOBIpeople)
+**Links:** [Project details](https://ayresdaioneto.pt/en/projects) · [Internship experience](https://ayresdaioneto.pt/en/experience) · [Ask about this project](mailto:ayresdaioneto@gmail.com?subject=MOBIpeople)
 
 ### LGP Tradutor: Portuguese Sign Language Translator
 
@@ -84,7 +85,7 @@ Interactive platform that translates fingerspelling and Portuguese Sign Language
 
 **Stack:** [TensorFlow.js](https://www.tensorflow.org/js), [JavaScript](https://developer.mozilla.org/docs/Web/JavaScript), [SQLite](https://www.sqlite.org), PWA, [Vercel](https://vercel.com)
 
-**Links:** [Desktop demo](https://lgp-tradutor.vercel.app/) · [Mobile demo (PWA)](https://lgp-tradutor.vercel.app/mobile/) · [Source code](https://github.com/ayresdaio/Hack-4-Good) · [Project details](https://ayresdaioneto.pt/projetos)
+**Links:** [Desktop demo](https://lgp-tradutor.vercel.app/) · [Mobile demo (PWA)](https://lgp-tradutor.vercel.app/mobile/) · [Source code](https://github.com/ayresdaio/Hack-4-Good) · [Project details](https://ayresdaioneto.pt/en/projects)
 
 ### Website for Local Businesses
 
@@ -96,15 +97,15 @@ School project to help local businesses get a strong online presence. Built in W
 
 **Stack:** [WordPress](https://wordpress.org), [Divi](https://www.elegantthemes.com/gallery/divi/)
 
-**Links:** [Project details](https://ayresdaioneto.pt/projetos) · [Ask about this project](mailto:ayresdaioneto@gmail.com?subject=Website%20for%20local%20businesses)
+**Links:** [Project details](https://ayresdaioneto.pt/en/projects) · [Ask about this project](mailto:ayresdaioneto@gmail.com?subject=Website%20for%20local%20businesses)
 
 ### Ledgemov: Finance and Accounting Automation
 
-Financial management and accounting automation platform for freelancers.
+Financial management and accounting automation platform for freelancers: expenses, income and sharing with an accountant. Currently in development, not launched yet.
 
 **Stack:** [TypeScript](https://www.typescriptlang.org)
 
-**Links:** [Ask about this project](mailto:ayresdaioneto@gmail.com?subject=Ledgemov)
+**Links:** [Website](https://ledgemov.com) · [Ask about this project](mailto:ayresdaioneto@gmail.com?subject=Ledgemov)
 
 ### Interest Calculator in Python
 
@@ -118,11 +119,28 @@ Command-line tool built for a Mathematics (Discrete Models) assessment. It calcu
 
 | Period | Role | Where |
 | :--- | :--- | :--- |
-| May - Jun 2025 | [Full-Stack Developer (internship)](https://ayresdaioneto.pt/experiencia) | MOBIpeople |
-| May - Jun 2024, Jan 2026 | [IT Technician (internship)](https://ayresdaioneto.pt/experiencia) | Municipality of Penacova |
-| Nov - Dec 2024 | [Erasmus+ internship](https://ayresdaioneto.pt/experiencia) | Escola Creu Alta, Sabadell, Spain |
-| Apr - May 2024 | [Erasmus+ internship](https://ayresdaioneto.pt/experiencia) | Enlaza IT, Seville, Spain |
-| 2023 - 2026 | [Technical Course in Computer Systems Management and Programming](https://ayresdaioneto.pt/educacao) | Escola Profissional de Penacova |
+| Jun - Jul 2026 | [Facilities Assistant (internship)](https://ayresdaioneto.pt/en/experience) | TUMO Portugal, Coimbra |
+| May - Jun 2025 | [Full-Stack Developer (internship)](https://ayresdaioneto.pt/en/experience) | MOBIpeople |
+| May - Jun 2024, Jan 2026 | [IT Technician (internship)](https://ayresdaioneto.pt/en/experience) | Municipality of Penacova |
+| Nov - Dec 2024 | [Erasmus+ internship](https://ayresdaioneto.pt/en/experience) | Escola Creu Alta, Sabadell, Spain |
+| Apr - May 2024 | [Erasmus+ internship](https://ayresdaioneto.pt/en/experience) | Enlaza IT, Seville, Spain |
+| 2023 - 2026 | [Technical Course in Computer Systems Management and Programming](https://ayresdaioneto.pt/en/education) (completed) | Escola Profissional de Penacova |
+
+## Certifications
+
+- **Python:** [freeCodeCamp](https://www.freecodecamp.org) certification
+- **Artificial Intelligence:** Master AI with Gemini and Generative Artificial Intelligence (Google / Santander Open Academy)
+- **NAU Platform:** Software Development Techniques (Polytechnic of Lisbon), Database Fundamentals, Introduction to HTML, Introduction to Good Cybersecurity Practices, Cyber Secure Citizen, Communicate with Clarity, Digital Productivity Tools
+
+More on my [education page](https://ayresdaioneto.pt/en/education).
+
+## Languages
+
+| Language | Level |
+| :--- | :--- |
+| Portuguese | Native |
+| Spanish | Intermediate (B1), with work experience in Spain |
+| English | Basic (A1) |
 
 ## How I Work
 
@@ -133,8 +151,8 @@ Command-line tool built for a Mathematics (Discrete Models) assessment. It calcu
 ## Contact
 
 <p align="center">
-  <a href="https://ayresdaioneto.pt">ayresdaioneto.pt</a> &nbsp;|&nbsp;
-  <a href="https://ayresdaioneto.pt/contacto">Contact page</a> &nbsp;|&nbsp;
+  <a href="https://ayresdaioneto.pt/en">ayresdaioneto.pt</a> &nbsp;|&nbsp;
+  <a href="https://ayresdaioneto.pt/en/contact">Contact page</a> &nbsp;|&nbsp;
   <a href="https://www.linkedin.com/in/ayres-daio-neto">LinkedIn</a> &nbsp;|&nbsp;
   <a href="mailto:ayresdaioneto@gmail.com">ayresdaioneto@gmail.com</a>
 </p>
